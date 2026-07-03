@@ -35,7 +35,7 @@ The internal descriptor track yields highly accurate predictions, with tree ense
 
 To evaluate the boundary limits of physics-based models, graph neural networks, and standard ML, models were mapped against distinct paradigms:
 
-* **Slack Physics Formula Validation ($R^2$: -4.6019, RMSE: 32.26):** While the analytical Slack formula captures the primary directional trend of the Debye temperature, it struggles to account for material-specific phonon-phonon scattering and structural anomalies. Trend correlation with SHAP values remains at $r = 0.389$.
+* **Slack Physics Formula Validation :** While the analytical Slack formula captures the primary directional trend of the Debye temperature, it struggles to account for material-specific phonon-phonon scattering and structural anomalies. Trend correlation with SHAP values remains at $r = 0.389$.
 * **Physics-Informed Hybrid ($R^2$: 0.5597, RMSE: 9.05):** Incorporating the analytical Slack model output as a prior within a residual hybrid framework regularizes learning, yielding a balanced physics-ML combination.
 * **CGCNN Crystal-Structure Model ($R^2$: 0.4405, RMSE: 7.64):** Trained on a matched subset of 4,689 crystal structures retrieved from the Materials Project via API, the Crystal Graph Convolutional Neural Network captures explicitly learned spatial geometries.
 * **Track-B Composition-Only ML ($R^2$: 0.5854, RMSE: 8.71):** Utilizing 132 `matminer` composition descriptors, the pipeline identifies broad elemental row, group, and valence patterns, which were optimized using SelectKBest feature reduction down to a tuned set of $k=72$ features.
